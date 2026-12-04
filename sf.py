@@ -8,7 +8,7 @@
    ╚═╝     ╚═╝   ╚═╝   ╚══════╝╚═╝
 
    mysf cli · single file · termux ready
-   powered by @enzlupi · 2027
+   powered by @XLSMARTLC · 2027
 """
 import json, os, re, sys, time, uuid, base64
 from datetime import datetime
@@ -1107,7 +1107,7 @@ if __name__ == "__main__":
                 poin_menu()
         elif a and a[0] in ("help", "-h", "--help", "h"):
             print()
-            print(B("  mysf cli") + Dm("  ·  powered by @enzlupi · 2027"))
+            print(B("  mysf cli") + Dm("  ·  powered by @XLSMARTLC · 2027"))
             print(Dm("  ──────────────────────────────"))
             print("  sf.py            menu")
             print("  sf.py status     status akun")
