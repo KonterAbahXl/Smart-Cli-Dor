@@ -1036,7 +1036,7 @@ def draw():
     print()
     for line in BANNER:
         print("  " + Cy(line))
-    print("  " + Dm("mysf cli") + Dm("  ·  ") + Dm("powered by @enzlupi · 2027"))
+    print("  " + Dm("mysf cli") + Dm("  ·  ") + Dm("powered by @XLSMARTLC · 2027"))
     print()
     print("  " + Dm("%-9s" % "nomor") + B(mdn))
     print("  " + Dm("%-9s" % "status") + Dm(st))
